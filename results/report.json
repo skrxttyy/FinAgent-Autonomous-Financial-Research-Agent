@@ -1,0 +1,34 @@
+{
+  "dataset": "invented company disclosures, USD millions",
+  "question": "How did operating margin change?",
+  "steps": [
+    "retrieve_comparable_periods",
+    "calculate_changes",
+    "collect_commentary"
+  ],
+  "calculations": {
+    "revenue_growth": 0.19999999999999996,
+    "previous_margin": 0.1,
+    "current_margin": 0.15,
+    "margin_change_pp": 4.999999999999999,
+    "sources": [
+      "invented-2024:p1",
+      "invented-2025:p1"
+    ],
+    "formula": "operating_margin = operating_income / revenue"
+  },
+  "disclosed_commentary": [
+    {
+      "source": "invented-2024:p1",
+      "text": "Prior-year operations."
+    },
+    {
+      "source": "invented-2025:p1",
+      "text": "Management describes a change in product mix."
+    }
+  ],
+  "memo": "Operating margin changed by 5.00 percentage points.",
+  "unresolved": [
+    "Commentary is supplied disclosure; causal attribution is not established."
+  ]
+}
